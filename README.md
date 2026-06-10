@@ -1,4 +1,5 @@
-# DevOps Project 006 — Two-Tier AWS Infrastructure with Terraform
+# DevOps Project 006 
+# Two-Tier AWS Infrastructure with Terraform
 
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-7B42BC?style=for-the-badge&logo=terraform)
 ![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonaws)
